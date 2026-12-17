@@ -3,12 +3,24 @@ A wrapper of ldap_shell.py module which in ntlmrelayx.
 
 ## Table of content
 * [Overview](#Overview)
+* [Installation](#Installation)
 * [Menu](#Menu)
 * [Screenshots](#Screenshots)
 * [References](#References)
 
 ### Overview
 LDAP cli from ntlmrelayx, use to break active directory remotely.
+
+### Installation
+Using `uv` (recommended):
+```bash
+uv tool install git+https://github.com/XiaoliChan/LDAPShell
+```
+
+Using `pipx`:
+```bash
+pipx install git+https://github.com/XiaoliChan/LDAPShell
+```
 
 ### Menu
 - add_computer
