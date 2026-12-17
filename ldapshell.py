@@ -65,7 +65,7 @@ class ldap_Shell:
         ldap_shell = LdapShell(self.baseDN, domainDumper, ldap_session)
         ldap_shell.cmdloop()
 
-if __name__ == '__main__':
+def main():
     logger.init()
     print(version.BANNER)
 
@@ -131,5 +131,10 @@ if __name__ == '__main__':
             traceback.print_exc()
         logging.error(e)
     sys.exit(0)
+
+
+if __name__ == '__main__':
+    main()
+
 
     
