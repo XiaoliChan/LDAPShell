@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ldapshell"
+version = "0.1.0"
+description = "A wrapper of ldap_shell.py module from ntlmrelayx"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "impacket",
+    "ldap3",
+    "ldapdomaindump",
+    "six",
+]
+
+[project.scripts]
+ldapshell = "ldapshell:main"
+
+[tool.setuptools]
+py-modules = ["ldapshell"]
+packages = ["utils"]
